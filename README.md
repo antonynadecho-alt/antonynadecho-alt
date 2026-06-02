@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi there 👋, I'm Antony
 
-<!--
-**antonynadecho-alt/antonynadecho-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 🎓 BBIT Student at Strathmore University
+- 💻 Learning Software Development
+- 🎹 I enjoy playing piano
+- ♟️ Chess enthusiast
 
-Here are some ideas to get you started:
+## Currently Learning
+- Python
+- C++
+- Web Development
+- Git and GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goals
+- Become a software engineer
+- Build useful applications
+- Learn AI and cloud computing
+
+## Fun Fact
+I enjoy solving chess puzzles and learning new technology skills.
